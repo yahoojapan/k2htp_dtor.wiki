@@ -7,3 +7,10 @@ K2HTPDTOR can transfer the K2HASH operation transactions to other hosts using [C
 As another function, K2HTPDTOR accepts transactions and provides a general way to do their own processing.  
 By providing this general method, it is possible to perform any processing triggered by a transaction.
 
+For a detailed explanation of **K2HTPDTOR**, please see [here](https://k2htpdtor.antpick.ax/).
+
+# About AntPickax
+**K2HTPDTOR** is one of AntPickax products Yahoo! JAPAN publishes as open source.
+For a detailed explanation of **AntPickax**, please see [here](https://antpick.ax/).
+
+
